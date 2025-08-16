@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-NotificationAreaCategory": "Display",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "AVAM@github.io",
+                "Name": "Artur Martins"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Easily switch between different refresh rates",
+        "Description[pt_PT]": "Mude facilmente entre diferentes taxas de atualização",
+        "Icon": "computer-laptop",
+        "Id": "com.github.avam.hzswitch",
+        "EnabledByDefault": true,
+        "License": "GPL",
+        "Name": "HzSwitch",
+        "Version": "0.1",
+        "Website": "https://www.kde.org/"
+    }
+}
